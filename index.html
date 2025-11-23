@@ -1,315 +1,392 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Web Developer Portfolio</title>
-    <link rel="stylesheet" href="./styles/styles.css" />
-    <link rel="stylesheet" href="./styles/navbar.css" />
-    <link rel="stylesheet" href="./styles/banner.css" />
-    <link rel="stylesheet" href="./styles/about.css" />
-    <link rel="stylesheet" href="./styles/experiences.css" />
-    <link rel="stylesheet" href="./styles/projects.css" />
-    <link rel="stylesheet" href="./styles/modal.css" />
-    <!-- Animate on Scroll-->
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <!--Font FAMILIES-->
-    <link
-      href="https://fonts.googleapis.com/css?family=Roboto"
-      rel="stylesheet"
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Anton&display=swap"
-      rel="stylesheet"
-    />
-    <!--tailwind-->
-    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
-    <!--Font Awesome-->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
-      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-    />
-  </head>
-  <body>
-    <div class="pattern"></div>
-    <section id="home">
-      <div class="home-banner">
-        <div class="greetings-banner">
-          <div class="greetings">
-            <p class="hello">Hello, I am</p>
-            <p class="my-name">JASPHER</p>
-            <p class="text-gray">
-              Aspiring full-stack web developer from the Polytechnic University
-              of the Philippines
-            </p>
-          </div>
-          <div class="d-flex justify-content-center">
-            <img class="my-picture" src="./assets/square.jpg" alt="my image" />
-          </div>
-        </div>
-        <div class="call-to-action">
-          <a class="cta-btn" href="#about">Nice to meet you! </a>
-        </div>
-      </div>
-    </section>
-    <section id="about">
-      <div>
-        
-      </div>
-      <div class="about-container container">
-        <div class="about-me" data-aos="fade-up" data-aos-duration="1000">
-          <p class="about-header">ABOUT ME</p>
-          <p class="about-text">
-            Hi, I'm Jaspher Xyke M. Cortez, a BSIT student at the Polytechnic
-            University of the Philippines - San Juan. I am aspiring to be a full
-            stack web developer and fulfil my passion. <br /><br />
-            I work with JavaScript, React.js, React Native, Laravel, and
-            Tailwind CSS to build modern web and mobile applications. I enjoy
-            collaborating with teams to create efficient and user-friendly
-            solutions. As the leader of our capstone project, I thrive in
-            problem-solving and teamwork. <br /><br />
-            I'm always eager to learn and grow in the ever-evolving world of
-            technology. Let's build something amazing together!
-          </p>
-          <div class="social-icons">
-            <a href="https://github.com/jasxyke"
-              ><i class="fab fa-github"></i
-            ></a>
-            <a href="https://www.linkedin.com/in/jaspher-xyke-cortez-06b712230"
-              ><i class="fa-brands fa-linkedin"></i
-            ></a>
-            <a href="https://www.facebook.com/jasXyke/"
-              ><i class="fa-brands fa-facebook"></i
-            ></a>
-          </div>
-        </div>
-        <div class="education" data-aos="fade-up" data-aos-duration="1000">
-          <p class="about-header" >EDUCATION</p>
-          <div class="education-grid">
-            <p class="about-text">2023 to the Present</p>
-            <p class="">Bachelor of Science in Information Technology <br>Polytechnic University of the Philippines – San Juan</p>
-          </div>
-          <div class="education-grid">
-            <p class="about-text">2020 to 2023</p>
-            <p>Diploma in Information Communication Technology <br> Polytechnic University of the Philippines – Sta. Mesa</p>
-          </div>
-          <div class="education-grid">
-            <p class="about-text">2017 to 2020</p>
-            <p>Senior High School Honor Student <br> AMA Computer College Pasig</p>
-          </div>
-        </div>
-        </div>
-      </div>
-    </section>
-    <section id="experiences">
-      <p class="title-header">EXPERIENCES</p>
-      <div class="container experience-container">
+	<head>
+		<meta charset="UTF-8"/>
+		<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+		<title>Jaspher Xyke M. Cortez | Web Developer Portfolio</title>
+		<link rel="stylesheet" href="./styles/styles.css"/>
+		<link rel="stylesheet" href="./styles/navbar.css"/>
+		<link rel="stylesheet" href="./styles/banner.css"/>
+		<link rel="stylesheet" href="./styles/about.css"/>
+		<link rel="stylesheet" href="./styles/experiences.css"/>
+		<link rel="stylesheet" href="./styles/projects.css"/>
+		<link
+		rel="stylesheet" href="./styles/modal.css"/>
+		<!-- Animate on Scroll-->
+		<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"/>
+		<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+		<!--Font FAMILIES-->
+		<link href="https://fonts.googleapis.com/css?family=Roboto" rel="stylesheet"/>
+		<link rel="preconnect" href="https://fonts.googleapis.com"/>
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+		<link
+		href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet"/>
+		<!--tailwind-->
+		<script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+		<!--Font Awesome-->
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"/>
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+	</head>
+	<body>
+		<div class="pattern"></div>
+		<section id="home">
+			<div class="home-banner">
+				<div class="greetings-banner">
+					<div class="greetings">
+						<p class="hello">Hello, I am</p>
+						<p class="my-name">JASPHER</p>
+						<p class="text-gray">
+							A Full-Stack Web Developer providing Web Services (Drupal, WordPress, Laravel, Vue.js, Ubuntu)
+						</p>
+					</div>
+					<div class="d-flex justify-content-center">
+						<img class="my-picture" src="./assets/square.jpg" alt="my image"/>
+					</div>
+				</div>
+				<div class="call-to-action">
+					<a class="cta-btn" href="#about">Nice to meet you!
+					</a>
+				</div>
+			</div>
+		</section>
+		<section id="about">
+			<div></div>
+			<div class="about-container container">
+				<div class="about-me" data-aos="fade-up" data-aos-duration="1000">
+					<p class="about-header">ABOUT ME</p>
+					<p class="about-text">
+						Hi, I'm Jaspher Xyke M. Cortez, a Full-Stack Web Developer based in the Philippines who provides web services.
+						<br/><br/>
+						I work with Drupal, WordPress, Laravel, Vue.js, JavaScript, React.js, React Native, and Tailwind CSS to build modern web and mobile applications. I enjoy collaborating with teams to create efficient and user-friendly solutions. As the leader of our capstone project, I thrive in problem-solving and teamwork.
+						<br/><br/>
+						I'm always eager to learn and grow in the ever-evolving world of technology.
+					</p>
+					<div class="social-icons">
+						<a href="https://github.com/jasxyke">
+							<i class="fab fa-github"></i>
+						</a>
+						<a href="https://www.linkedin.com/in/jaspher-xyke-cortez-06b712230">
+							<i class="fa-brands fa-linkedin"></i>
+						</a>
+						<a href="https://www.facebook.com/jasXyke/">
+							<i class="fa-brands fa-facebook"></i>
+						</a>
+					</div>
+				</div>
+				<div class="education" data-aos="fade-up" data-aos-duration="1000">
+					<p class="about-header">EDUCATION</p>
+					<div class="education-grid">
+						<p class="about-text">2023 to the 2025</p>
+						<p class="">Bachelor of Science in Information Technology
+							<br>Polytechnic University of the Philippines – San Juan</p>
+					</div>
+					<div class="education-grid">
+						<p class="about-text">2020 to 2023</p>
+						<p>Diploma in Information Communication Technology
+							<br>
+							Polytechnic University of the Philippines – Sta. Mesa</p>
+					</div>
+					<div class="education-grid">
+						<p class="about-text">2017 to 2020</p>
+						<p>Senior High School Honor Student
+							<br>
+							AMA Computer College Pasig</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</body>
+</html></section><section id="experiences">
+<p class="title-header">EXPERIENCES</p>
+<div class="container experience-container">
+	<div class="experience" data-aos="fade-up" data-aos-duration="600">
+		<div class="img-container">
+			<a href="https://glimsol.com" target="_blank"><img class="experience-img" src="./assets/glimsol.jpg" alt="glimsol"></a>
+		</div>
+		<p class="dim-gray-text">04/2025 to Present</p>
+		<p class="">
+			<span class="">Junior Web Developer</span>
+			Glimsol Information Technology Services</p>
+		<p class="gray-text">
+			Developed Responsive Websites and Web Applications using Drupal CMS Laravel Framework. Collaborated with cross-functional teams to quickly deliver high-quality web solutions that meet client requirements and enhance user experience.
+		</p>
+		<div class="skills-capsules">
+			<p class="capsule">Drupal CMS</p>
+			<p class="capsule">Laravel</p>
+			<p class="capsule">WordPress</p>
+			<p class="capsule">Tailwind CSS</p>
+			<p class="capsule">Bootstrap</p>
+			<p class="capsule">Ubuntu</p>
+		</div>
+	</div>
+	<div class="experience" data-aos="fade-up" data-aos-duration="600">
+		<div class="img-container">
+			<img class="experience-img" src="./assets/APD.jpg" alt="apd">
+		</div>
+		<p class="dim-gray-text">04/2023 to 09/2023</p>
+		<p class="">
+			<span class="">Intern Web Developer</span>
+			- Asia Pacific Digital - Manila (GrowthOps Asia)</p>
+		<p class="gray-text">
+			Developed and maintained web pages according to client requests using CMS technology (Adobe Experience Manager) in collaboration with fellow developers and project managers.
+		</p>
+		<div class="skills-capsules">
+			<p class="capsule">Javascript</p>
+			<p class="capsule">CSS</p>
+			<p class="capsule">AEM</p>
+			<p class="capsule">React JS</p>
+		</div>
+	</div>
+	<div class="experience" data-aos="fade-up" data-aos-duration="800">
+		<div class="img-container">
+			<img class="experience-img" src="./assets/PUP.svg" alt="pup">
+		</div>
+		<p class="dim-gray-text">08/2022 to 02/2023</p>
+		<p>Student Assistant - Polytechnic University of the Philippines ITECH</p>
+		<p class="gray-text">Assisted our chairperson and the registrar’s office with their daily 
+																																																																																																																																				              paperwork, storage and digitizing of files, assisted fellow students, and be of service in various school events.</p>
+		<div class="skills-capsules">
+			<p class="capsule">Communication</p>
+			<p class="capsule">Attention to Detail</p>
+			<p class="capsule">Client Serice</p>
+			<p class="capsule">Organizational Skills</p>
+		</div>
+	</div>
+	<div class="experience" data-aos="fade-up" data-aos-duration="1000">
+		<div class="img-container">
+			<img class="experience-img" src="./assets/JASS.png" alt="apd">
+		</div>
+		<p class="dim-gray-text">
+			11/2019 to 12/2019
+		</p>
+		<p>On-the-job Training Installations Helper - J.A.S.S. Installation Services</p>
+		<p class="gray-text">Assisted with installing and repairing internet connections for various condos and houses</p>
+		<div class="skills-capsules">
+			<p class="capsule">Communication</p>
+			<p class="capsule">Client Serice</p>
+			<p class="capsule">Problem Solving</p>
+		</div>
+	</div>
+</div></section><section id="projects">
+<div id="imageModal" class="modal">
+	<span class="close" onclick="closeModal()">&times;</span>
+	<img class="modal-content" id="modalImage">
+</div>
+<p class="title-header">PROJECTS</p>
+<div class="container projects-container">
+	<div class="project" data-aos="fade-up" data-aos-duration="500">
+		<div class="project-img-container">
+			<img class="project-img" src="./assets/screenshots/juanflix/homepage.jpg" alt="Juanflix">
+		</div>
+		<div class="project-desc">
+			<p class="project-name">JuanFlix
+				<a href="https://staging.juanflix.com.ph/">
+					<i style="font-size: 1.25rem;" class="fa-solid fa-arrow-up-right-from-square"></i>
+				</a>
+				<span class="capsule-contributed">Contributed to the Project</span>
+			</p>
+		</p>
+		<p class="text-gray project-text">JuanFlix: The FDCP Channel is an OTT streaming platform offering quality content for local and international film enthusiasts, learners, and filmmakers. I had contributed to the project in terms of Backend Development using Laravel Framework, Tailwind CSS, Filament, and Livewire.</p>
+		<div class="skills-capsules">
+			<p class="capsule">Laravel Framework</p>
+			<p class="capsule">Tailwind CSS</p>
+			<p class="capsule">Filament</p>
+			<p class="capsule">Livewire</p>
+			<p class="capsule">Ubuntu</p>
+		</div>
+	</div>
+</div>
 
-        <div class="experience" data-aos="fade-up" data-aos-duration="600">
-          <div class="img-container">
-            <img class="experience-img" src="./assets/APD.jpg" alt="apd">
-          </div>
-          <p class="dim-gray-text">04/2023 to 09/2023</p>
-          <p class=""><span class="">Intern Web Developer</span> - Asia Pacific Digital - Manila (GrowthOps Asia)</p>
-          <p class="gray-text">
-            Developed and maintained web pages according to client requests using CMS technology (Adobe Experience Manager) in collaboration with fellow developers and project managers. 
-          </p>
-          <div class="skills-capsules">
-            <p class="capsule">Javascript</p>
-            <p class="capsule">CSS</p>
-            <p class="capsule">AEM</p>
-            <p class="capsule">React JS</p>
-          </div>
-        </div>
-        <div class="experience" data-aos="fade-up" data-aos-duration="800">
-          <div class="img-container">
-            <img class="experience-img" src="./assets/PUP.svg" alt="pup">
-          </div>
-            <p class="dim-gray-text">08/2022 to 02/2023</p>
-            <p>Student Assistant - Polytechnic University of the Philippines ITECH</p>
-            <p class="gray-text">Assisted our chairperson and the registrar’s office with their daily 
-              paperwork, storage and digitizing of files, assisted fellow students, and be of service in various school events.</p>
-            <div class="skills-capsules">
-              <p class="capsule">Communication</p>
-              <p class="capsule">Attention to Detail</p>
-              <p class="capsule">Client Serice</p>
-              <p class="capsule">Organizational Skills</p>
-            </div>
-          </div>
-        <div class="experience" data-aos="fade-up" data-aos-duration="1000">
-          <div class="img-container">
-            <img class="experience-img" src="./assets/JASS.png" alt="apd">
-          </div>
-          <p class="dim-gray-text">
-            11/2019 to 12/2019
-          </p>
-          <p>On-the-job Training Installations Helper - J.A.S.S. Installation Services</p>
-          <p class="gray-text">Assisted with installing and repairing internet connections for various condos and houses</p>
-            <div class="skills-capsules">
-              <p class="capsule">Communication</p>
-              <p class="capsule">Client Serice</p>
-              <p class="capsule">Problem Solving</p>
-            </div>
-          </div>
-      </div>
-    </section>
-    <section id="projects">
-      <div id="imageModal" class="modal">
-        <span class="close" onclick="closeModal()">&times;</span>
-        <img class="modal-content" id="modalImage">
-      </div>
-      <p class="title-header">PROJECTS</p>
-      <div class="container projects-container">
-        <div class="project" data-aos="fade-up" data-aos-duration="500">
-          <div class="project-img-container">
-            <img class="project-img" src="./assets/dvillager.png" alt="">
-          </div>
-          <div class="project-desc">
-            <p class="project-name">D'Villager <a href="https://github.com/jasxyke/villager-system" target="_blank"
-              ><i style="font-size: 1.25rem;margin-right: 3px;" class="fab fa-github" ></i
-            ></a> <a href="https://dvillager.com"><i style="font-size: 1.25rem;" class="fa-solid fa-arrow-up-right-from-square"></i></a></p>
-            <p class="text-gray project-text">D'Villager is a web and mobile-based platform designed to streamline residential community operations. It enables admins to manage houses, process car sticker and permit requests, track bill payments, handle complaints, and send push notifications. The system also features financial reporting for income and expenses, ensuring transparency. Built with React.js, React Native, Laravel, and Tailwind CSS, it enhances efficiency, communication, and overall village management.</p>
-            <div class="skills-capsules">
-              <p class="capsule">React JS</p>
-              <p class="capsule">Laravel</p>
-              <p class="capsule">React Native</p>
-              <p class="capsule">Tailwind CSS</p>
-            </div>
-          </div>
-        </div>
-        
-        <div class="screenshot-container">
-          <div class="screenshots">
-            <img src="./assets/screenshots/Web-App-village/announcements.jpeg" alt="">
-            <img src="./assets/screenshots/Web-App-village/bills.jpeg" alt="">
-            <img src="./assets/screenshots/Web-App-village/Booking.jpeg" alt="">
-            <img src="./assets/screenshots/Web-App-village/car stickers review.jpeg" alt="">
-            <img src="./assets/screenshots/Web-App-village/Car Stickers.jpeg" alt="">
-            <img src="./assets/screenshots/Web-App-village/complaints.jpeg" alt="">
-            <img src="./assets/screenshots/Web-App-village/houses add house.jpeg" alt="">
-            <img src="./assets/screenshots/Web-App-village/houses.jpeg" alt="">
-            <img src="./assets/screenshots/Web-App-village/Permits.jpeg" alt="">
-            <img src="./assets/screenshots/Web-App-village/reports page.jpeg" alt="">
-            <img src="./assets/screenshots/Web-App-village/users page.jpeg" alt="">
-            <img src="./assets/screenshots/mobile-village/1.jpg" alt="">
-            <img src="./assets/screenshots/mobile-village/2.jpg" alt="">
-            <img src="./assets/screenshots/mobile-village/3.jpg" alt="">
-            <img src="./assets/screenshots/mobile-village/4.jpg" alt="">
-            <img src="./assets/screenshots/mobile-village/5.jpg" alt="">
-            <img src="./assets/screenshots/mobile-village/6.jpg" alt="">
-            <img src="./assets/screenshots/mobile-village/8.jpg" alt="">
-            <img src="./assets/screenshots/mobile-village/9.jpg" alt="">
-            <img src="./assets/screenshots/mobile-village/10.jpg" alt="">
-            <img src="./assets/screenshots/mobile-village/11.jpg" alt="">
-            <img src="./assets/screenshots/mobile-village/12.jpg" alt="">
-            <img src="./assets/screenshots/mobile-village/14.jpg" alt="">
-            <img src="./assets/screenshots/mobile-village/15.jpg" alt="">
-            <img src="./assets/screenshots/mobile-village/16.jpg" alt="">
+<div class="screenshot-container">
+	<div class="screenshots">
+		<img src="./assets/screenshots/juanflix/dashboard.jpg" alt="Juanflix Dashboard">
+		<img src="./assets/screenshots/juanflix/search-page.jpg" alt="Juanflix Search Page">
+		<img src="./assets/screenshots/juanflix/about-us.png" alt="Juanflix About Us Page">
+	</div>
+	<div class="close-btn">Close</div>
+</div>
+<div class="project" data-aos="fade-up" data-aos-duration="500">
+	<div class="project-img-container">
+		<img class="project-img" src="./assets/screenshots/sentrina/sentrina.jpg" alt="Sentrina">
+	</div>
+	<div class="project-desc">
+		<p class="project-name">Sentrina
+			<a href="https://php82.glimsol.com/sentrina/web/">
+				<i style="font-size: 1.25rem;" class="fa-solid fa-arrow-up-right-from-square"></i>
+			</a>
+			<span class="capsule-contributed">Major Contribution to the Project</span>
+		</p>
+	</p>
+	<p class="text-gray project-text">Sentrina is the flagship development of Red Oak Properties. I had major contibutions using Drupal CMS Framework.</p>
+	<div class="skills-capsules">
+		<p class="capsule">Drupal CMS</p>
+		<p class="capsule">CSS</p>
+		<p class="capsule">Javascript</p>
+	</div>
+</div></div><div class="screenshot-container">
+<div class="screenshots">
+	<img src="./assets/screenshots/sentrina/house-models.jpg" alt="House Models">
+	<img src="./assets/screenshots/sentrina/contact-us.jpg" alt="Contact Us">
+	<img src="./assets/screenshots/sentrina/dashboard.png" alt="Dashboard">
+</div>
+</div>
+<div class="project" data-aos="fade-up" data-aos-duration="500">
+	<div class="project-img-container">
+		<img class="project-img" src="./assets/screenshots/oda/oda.png" alt="ODA Project">
+	</div>
+	<div class="project-desc">
+		<p class="project-name">MOF/PEMSEA ODA Project
+			<a href="https://easmarineplastics.seaknowledgebank.net/">
+				<i style="font-size: 1.25rem;" class="fa-solid fa-arrow-up-right-from-square"></i>
+			</a>
+			<span class="capsule-contributed">Major Contribution to the Project</span>
+		</p>
+	</p>
+	<p class="text-gray project-text">The Marine Plastics ODA Project is a six-year initiative between Partnerships in Environmental Management for the Seas of East Asia and the Republic of Korea through the Ministry of Oceans and Fisheries. I had major contribution with the face-lift of the website and further development with its CMS.</p>
+	<div class="skills-capsules">
+		<p class="capsule">Laravel Framework</p>
+		<p class="capsule">CSS</p>
+		<p class="capsule">Javascript</p>
+	</div>
+</div></div><div class="screenshot-container">
+<div class="screenshots">
+	<img src="./assets/screenshots/oda/project-highlights.png" alt="Projects">
+	<img src="./assets/screenshots/oda/objectives.png" alt="Objectives">
+	<img src="./assets/screenshots/oda/get-connected.png" alt="Get Connected">
+</div>
+<div class="close-btn">Close</div></div><div class="project" data-aos="fade-up" data-aos-duration="500">
+<div class="project-img-container">
+	<img class="project-img" src="./assets/dvillager.png" alt="">
+</div>
+<div class="project-desc">
+	<p class="project-name">D'Villager
+		<a href="https://github.com/jasxyke/villager-system" target="_blank">
+			<i style="font-size: 1.25rem;margin-right: 3px;" class="fab fa-github"></i>
+		</a>
+		<a href="https://dvillager.com">
+			<i style="font-size: 1.25rem;" class="fa-solid fa-arrow-up-right-from-square"></i>
+		</a>
+	</p>
+	<p class="text-gray project-text">D'Villager is a web and mobile-based platform designed to streamline residential community operations. It enables admins to manage houses, process car sticker and permit requests, track bill payments, handle complaints, and send push notifications. The system also features financial reporting for income and expenses, ensuring transparency. Built with React.js, React Native, Laravel, and Tailwind CSS, it enhances efficiency, communication, and overall village management.</p>
+	<div class="skills-capsules">
+		<p class="capsule">React JS</p>
+		<p class="capsule">Laravel</p>
+		<p class="capsule">React Native</p>
+		<p class="capsule">Tailwind CSS</p>
+	</div>
+</div></div><div class="screenshot-container">
+<div class="screenshots">
+	<img src="./assets/screenshots/Web-App-village/announcements.jpeg" alt="">
+	<img src="./assets/screenshots/Web-App-village/bills.jpeg" alt="">
+	<img src="./assets/screenshots/Web-App-village/Booking.jpeg" alt="">
+	<img src="./assets/screenshots/Web-App-village/car stickers review.jpeg" alt="">
+	<img src="./assets/screenshots/Web-App-village/Car Stickers.jpeg" alt="">
+	<img src="./assets/screenshots/Web-App-village/complaints.jpeg" alt="">
+	<img src="./assets/screenshots/Web-App-village/houses add house.jpeg" alt="">
+	<img src="./assets/screenshots/Web-App-village/houses.jpeg" alt="">
+	<img src="./assets/screenshots/Web-App-village/Permits.jpeg" alt="">
+	<img src="./assets/screenshots/Web-App-village/reports page.jpeg" alt="">
+	<img src="./assets/screenshots/Web-App-village/users page.jpeg" alt="">
+	<img src="./assets/screenshots/mobile-village/1.jpg" alt="">
+	<img src="./assets/screenshots/mobile-village/2.jpg" alt="">
+	<img src="./assets/screenshots/mobile-village/3.jpg" alt="">
+	<img src="./assets/screenshots/mobile-village/4.jpg" alt="">
+	<img src="./assets/screenshots/mobile-village/5.jpg" alt="">
+	<img src="./assets/screenshots/mobile-village/6.jpg" alt="">
+	<img src="./assets/screenshots/mobile-village/8.jpg" alt="">
+	<img src="./assets/screenshots/mobile-village/9.jpg" alt="">
+	<img src="./assets/screenshots/mobile-village/10.jpg" alt="">
+	<img src="./assets/screenshots/mobile-village/11.jpg" alt="">
+	<img src="./assets/screenshots/mobile-village/12.jpg" alt="">
+	<img src="./assets/screenshots/mobile-village/14.jpg" alt="">
+	<img src="./assets/screenshots/mobile-village/15.jpg" alt="">
+	<img src="./assets/screenshots/mobile-village/16.jpg" alt="">
 
-          </div>
-          <!-- <p class="close-btn">Close</p> -->
-          <div class="close-btn">Close</div>
-          
-        </div>
-
-        <div class="project" data-aos="fade-up" data-aos-duration="800">
-          <div class="project-img-container">
-            <img class="project-img" src="./assets/screenshots/regitech/login page.png" alt="">
-          </div>
-          <div class="project-desc">
-            <p class="project-name">Regitech <a href="https://github.com/jasxyke/regitech-system" target="_blank"
-              ><i style="font-size: 1.25rem;" class="fab fa-github" ></i
-            ></a></p>
-            <p class="text-gray project-text">Admission Credentials Document Management System for the PUP ITECH Registrar's Office.</p>
-          <div class="skills-capsules">
-            <p class="capsule">React JS</p>
-            <p class="capsule">Laravel</p>
-            <p class="capsule">Bootstrap</p>
-          </div>
-          </div>
-        </div>
-        <div class="screenshot-container">
-          <div class="screenshots">
-            <img src="./assets/screenshots/regitech/login page.png" alt="">
-            <img src="./assets/screenshots/regitech/home_page.png" alt="">
-            <img src="./assets/screenshots/regitech/footer.png" alt="">
-            <img src="./assets/screenshots/regitech/submission_page.png" alt="">
-            <img src="./assets/screenshots/regitech/registrar_home.png" alt="">
-            <img src="./assets/screenshots/regitech/head_registrar.png" alt="">
-            <img src="./assets/screenshots/regitech/add_new_staff.png" alt="">
-            <img src="./assets/screenshots/regitech/manual_entry.png" alt="">
-            <img src="./assets/screenshots/regitech/record_view.png" alt="">
-            <img src="./assets/screenshots/regitech/student_records.png" alt="">
-          </div>
-          <div class="close-btn">Close</div>
-        </div>
-        <div class="project" data-aos="fade-up" data-aos-duration="800" style="cursor: unset;">
-          <div class="project-img-container">
-            <img class="project-img" src="./assets/screenshots/chess/chess_ss.png" alt="">
-          </div>
-          <div class="project-desc">
-            <p class="project-name">Basic Chess Game <a href="https://github.com/jasxyke/basic-chess-game" target="_blank"
-              ><i style="font-size: 1.25rem;;" class="fab fa-github" ></i
-            ></a>
-            <!-- <a target="_blank" href="https://relaxed-medovik-6cb01b.netlify.app/"><i style="font-size: 1.25rem;" class="fa-solid fa-arrow-up-right-from-square"></i></a> -->
-          </p>
-            <p class="text-gray project-text">A basic chess game using Javascript and the chess.js Javascript library for the game logic.</p>
-          <div class="skills-capsules">
-            <p class="capsule">HTML 5</p>
-            <p class="capsule">CSS</p>
-            <p class="capsule">Javascript</p>
-            <p class="capsule">Chess.js</p>
-          </div>
-          </div>
-        </div>
-        <div class="project" data-aos="fade-up" data-aos-duration="800" style="cursor: unset;" >
-          <div class="project-img-container">
-            <img class="project-img" src="./assets/screenshots/dino/dino_game.png" alt="">
-          </div>
-          <div class="project-desc">
-            <p class="project-name">Reskinned Google Dinosaur Game <a href="https://github.com/lovedino/lovedino.github.io" target="_blank"
-              ><i style="font-size: 1.25rem;;" class="fab fa-github" ></i
-            ></a><a target="_blank" href="https://lovedino.github.io/"><i style="font-size: 1.25rem;" class="fa-solid fa-arrow-up-right-from-square"></i></a></p>
-            <p class="text-gray project-text">My simple dinosaur game with different images for the dinosaur and the catus.</p>
-          <div class="skills-capsules">
-            <p class="capsule">HTML</p>
-            <p class="capsule">CSS</p>
-            <p class="capsule">JavaScript</p>
-          </div>
-          </div>
-        </div>
-        <div class="project" data-aos="fade-up" data-aos-duration="800" style="cursor: unset;" >
-          <div class="project-img-container">
-            <img class="project-img" src="./assets/screenshots/coding-exam/mockup.jpg" alt="">
-          </div>
-          <div class="project-desc">
-            <p class="project-name">My Coding Exam Output <a href="https://github.com/jasxyke/coding-exam" target="_blank"
-              ><i style="font-size: 1.25rem;;" class="fab fa-github" ></i
-            ></a><a target="_blank" href="https://relaxed-medovik-6cb01b.netlify.app/"><i style="font-size: 1.25rem;" class="fa-solid fa-arrow-up-right-from-square"></i></a></p>
-            <p class="text-gray project-text">My coding exam React App submission for GrowthOps Asia PH. <br><br>I was tasked to copy a mock design given. Additionally, it was also required to pull and display the table data from the API endpoint provided.</p>
-          <div class="skills-capsules">
-            <p class="capsule">React JS</p>
-            <p class="capsule">CSS</p>
-          </div>
-          </div>
-        </div>
-        
-      </div>
-    </section>
-  
-    <script>
-      AOS.init();
-    </script>
-    <script src="script.js"></script>
-  </body>
-</html>
+</div>
+<!-- <p class="close-btn">Close</p> -->
+<div class="close-btn">Close</div></div><div class="project" data-aos="fade-up" data-aos-duration="800">
+<div class="project-img-container">
+	<img class="project-img" src="./assets/screenshots/regitech/login page.png" alt="">
+</div>
+<div class="project-desc">
+	<p class="project-name">Regitech
+		<a href="https://github.com/jasxyke/regitech-system" target="_blank">
+			<i style="font-size: 1.25rem;" class="fab fa-github"></i>
+		</a>
+	</p>
+	<p class="text-gray project-text">Admission Credentials Document Management System for the PUP ITECH Registrar's Office.</p>
+	<div class="skills-capsules">
+		<p class="capsule">React JS</p>
+		<p class="capsule">Laravel</p>
+		<p class="capsule">Bootstrap</p>
+	</div>
+</div></div><div class="screenshot-container">
+<div class="screenshots">
+	<img src="./assets/screenshots/regitech/login page.png" alt="">
+	<img src="./assets/screenshots/regitech/home_page.png" alt="">
+	<img src="./assets/screenshots/regitech/footer.png" alt="">
+	<img src="./assets/screenshots/regitech/submission_page.png" alt="">
+	<img src="./assets/screenshots/regitech/registrar_home.png" alt="">
+	<img src="./assets/screenshots/regitech/head_registrar.png" alt="">
+	<img src="./assets/screenshots/regitech/add_new_staff.png" alt="">
+	<img src="./assets/screenshots/regitech/manual_entry.png" alt="">
+	<img src="./assets/screenshots/regitech/record_view.png" alt="">
+	<img src="./assets/screenshots/regitech/student_records.png" alt="">
+</div>
+<div class="close-btn">Close</div></div><div class="project" data-aos="fade-up" data-aos-duration="800" style="cursor: unset;">
+<div class="project-img-container">
+	<img class="project-img" src="./assets/screenshots/chess/chess_ss.png" alt="">
+</div>
+<div class="project-desc">
+	<p class="project-name">Basic Chess Game
+		<a href="https://github.com/jasxyke/basic-chess-game" target="_blank">
+			<i style="font-size: 1.25rem;;" class="fab fa-github"></i>
+		</a>
+		<!-- <a target="_blank" href="https://relaxed-medovik-6cb01b.netlify.app/"><i style="font-size: 1.25rem;" class="fa-solid fa-arrow-up-right-from-square"></i></a> -->
+	</p>
+	<p class="text-gray project-text">A basic chess game using Javascript and the chess.js Javascript library for the game logic.</p>
+	<div class="skills-capsules">
+		<p class="capsule">HTML 5</p>
+		<p class="capsule">CSS</p>
+		<p class="capsule">Javascript</p>
+		<p class="capsule">Chess.js</p>
+	</div>
+</div></div><div class="project" data-aos="fade-up" data-aos-duration="800" style="cursor: unset;">
+<div class="project-img-container">
+	<img class="project-img" src="./assets/screenshots/dino/dino_game.png" alt="">
+</div>
+<div class="project-desc">
+	<p class="project-name">Reskinned Google Dinosaur Game
+		<a href="https://github.com/lovedino/lovedino.github.io" target="_blank">
+			<i style="font-size: 1.25rem;;" class="fab fa-github"></i>
+		</a>
+		<a target="_blank" href="https://lovedino.github.io/">
+			<i style="font-size: 1.25rem;" class="fa-solid fa-arrow-up-right-from-square"></i>
+		</a>
+	</p>
+	<p class="text-gray project-text">My simple dinosaur game with different images for the dinosaur and the catus.</p>
+	<div class="skills-capsules">
+		<p class="capsule">HTML</p>
+		<p class="capsule">CSS</p>
+		<p class="capsule">JavaScript</p>
+	</div>
+</div></div><div class="project" data-aos="fade-up" data-aos-duration="800" style="cursor: unset;">
+<div class="project-img-container">
+	<img class="project-img" src="./assets/screenshots/coding-exam/mockup.jpg" alt="">
+</div>
+<div class="project-desc">
+	<p class="project-name">My Coding Exam Output
+		<a href="https://github.com/jasxyke/coding-exam" target="_blank">
+			<i style="font-size: 1.25rem;;" class="fab fa-github"></i>
+		</a>
+		<a target="_blank" href="https://relaxed-medovik-6cb01b.netlify.app/">
+			<i style="font-size: 1.25rem;" class="fa-solid fa-arrow-up-right-from-square"></i>
+		</a>
+	</p>
+	<p class="text-gray project-text">My coding exam React App submission for GrowthOps Asia PH.
+		<br><br>I was tasked to copy a mock design given. Additionally, it was also required to pull and display the table data from the API endpoint provided.</p>
+	<div class="skills-capsules">
+		<p class="capsule">React JS</p>
+		<p class="capsule">CSS</p>
+	</div>
+</div></div></div></section><script>AOS.init();</script><script src="script.js"></script></body></html>

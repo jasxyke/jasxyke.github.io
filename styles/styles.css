@@ -92,9 +92,15 @@ section {
   margin-top: 10px;
 }
 
-.capsule {
+.capsule,
+.capsule-contributed {
   border-radius: 15px;
   padding: 5px 15px;
   background-color: var(--matte-black);
   color: var(--bright-blue);
+}
+
+.capsule-contributed {
+  font-size: 0.85rem;
+  color: var(--gray);
 }

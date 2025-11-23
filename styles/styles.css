@@ -18,6 +18,10 @@ body {
   background-color: #0b0c10;
 }
 
+span.role {
+  color: var(--bright-blue);
+}
+
 .pattern {
   position: fixed;
   pointer-events: none;
